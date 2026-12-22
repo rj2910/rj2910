@@ -13,10 +13,10 @@ how they can solve real-world problems.
 
 ## AI Certifications
 
-| Course | Issuing Organization | Year |
-|---|---|---|
-| AI Fluency: Framework and Foundations | Anthropic | 2026 |
-| Claude 101 | Anthropic | 2026 |
+| Course | Issuing Organization | Year | Credential |
+|---|---|---|---|
+| AI Fluency: Framework and Foundations | Anthropic | 2026 | [View Certificate](./AI-Fluency-Anthropic.pdf) |
+| Claude 101 | Anthropic | 2026 | [View Certificate](./Claude-101-Anthropic.pdf) |
 
 ## AI & Technical Skills
 
